@@ -35,7 +35,7 @@ show_checklist() {
     if [ "$lower_check" -eq 1 ]; then
         echo "[PASS] Lowercase letter"
     else
-        echo "[MISS] Lowercase letter"
+        echo "[MISS] lowercase letter"
     fi
 
     if [ "$number_check" -eq 1 ]; then

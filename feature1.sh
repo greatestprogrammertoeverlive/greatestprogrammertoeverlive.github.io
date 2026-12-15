@@ -10,11 +10,11 @@ show_strength() {
     echo "-------------------------------"
 
     if [ "$score" -le 2 ]; then
-        echo "Password Strength: WEAK"
+        echo "Password Strength = WEAK"
     elif [ "$score" -le 4 ]; then
-        echo "Password Strength: MEDIUM"
+        echo "Password Strength = MEDIUM"
     else
-        echo "Password Strength: STRONG"
+        echo "Password Strength  = STRONG"
     fi
 
     echo " ---------------------------"

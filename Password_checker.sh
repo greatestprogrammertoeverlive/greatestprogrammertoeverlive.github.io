@@ -1,19 +1,19 @@
 
 #!/bin/bash
 
-# ==========================================
-# CPAN 133 - Operating Systems Project
-# Password Strength Checker
-# ==========================================
+#Task List 4:
 
-# Find the directory containing this script
+# Password Strength Checker
+
+
+
 SCRIPT_DIR="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
 
 # Connect the feature files
 source "$SCRIPT_DIR/feature1.sh"
 source "$SCRIPT_DIR/feature2.sh"
 
-# Display the main menu
+# Main menu
 show_menu() {
 
     echo ""
@@ -26,7 +26,7 @@ show_menu() {
     echo "======================================"
 }
 
-# Display password requirements
+# password requirements
 show_requirements() {
 
     echo ""
@@ -40,7 +40,7 @@ show_requirements() {
     echo ""
 }
 
-# Check the password
+# Checking password
 check_password() {
 
     local password="$1"
@@ -58,7 +58,7 @@ check_password() {
         score=$((score + 1))
     fi
 
-    # Check uppercase letters
+    # Check  for uppercase  letters
     if [[ "$password" =~ [A-Z] ]]; then
         upper_check=1
         score=$((score + 1))
@@ -94,14 +94,14 @@ check_password() {
     echo "Requirements met: $score out of 5"
 
     if [ "$score" -eq 5 ]; then
-        echo "All requirements have been met!"
+        echo "All the security requirements have been met!"
     else
         echo "Some requirements are still missing."
     fi
 
 }
 
-# Display help information
+# Displaying info
 show_help() {
 
     echo ""
@@ -110,13 +110,13 @@ show_help() {
     echo "Usage: ./Password_checker.sh [option]"
     echo ""
     echo "Options:"
-    echo "  -h, --help          Display help"
-    echo "  -r, --requirements  Display requirements"
-    echo "  -v, --version       Display version"
+    echo "  -h, --help          To Display help"
+    echo "  -r, --requirements   TO Display requirements"
+    echo "  -v, --version       To Display version"
     echo ""
 }
 
-# Handle command-line arguments
+
 case "$1" in
 
     -h|--help)
@@ -138,7 +138,7 @@ case "$1" in
         ;;
 
     *)
-        echo "Invalid argument. Use --help for assistance."
+        echo "Invalid argument. Use --help for any  assistance."
         exit 1
         ;;
 
@@ -177,7 +177,7 @@ do
         3)
 
             echo ""
-            echo "Thank you for using Password Strength Checker!"
+            echo "Thank you for using my Password Strength Checker"
             echo "Program closed."
             break
             ;;
@@ -185,7 +185,7 @@ do
         *)
 
             echo ""
-            echo "Invalid choice. Please select 1, 2, or 3."
+            echo "Invalid choice. Please select  rather 1, 2, or 3."
             ;;
 
     esac

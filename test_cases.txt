@@ -1,71 +1,59 @@
+Test Results
 
-CPAN 133 - Password Strength Checker
-TEST CASES
-
------------------------------------------
-Test 1
 Input: hello
-Expected: WEAK
-Reason: Only lowercase letters are present.
 
------------------------------------------
+Expected: WEAK
+
+Actual: WEAK
+
+Requirements  are met: 1 /5
+
+Result: PASS
+
 Test 2
+
 Input: hello123
-Expected: MEDIUM
-Reason: Length, lowercase letters and numbers.
 
------------------------------------------
+Expected: MEDIUM
+
+Actual: MEDIUM
+
+Requirements  are met: 3 / 5
+
+Result: PASS
+
 Test 3
+
 Input: Hello123
-Expected: MEDIUM
-Reason: Length, uppercase, lowercase and numbers.
 
------------------------------------------
+Expected: MEDIUM
+
+Actual: MEDIUM
+
+Requirements et: 4 / 5
+
+Result: PASS
+
 Test 4
+
 Input: Hello123!
+
 Expected: STRONG
-Reason: All five requirements are met.
 
------------------------------------------
+Actual: STRONG
+
+Requirements met: 5 /5
+
+Result: PASS
+
 Test 5
+
 Input: ABCDEFGH1!
+
 Expected: MEDIUM
-Reason: Length, uppercase, number and special character.
 
------------------------------------------
-Test 6
-Input: abcdefgh
-Expected: WEAK
-Reason: Length and lowercase letters only.
+Actual: MEDIUM
 
------------------------------------------
-Test 7
-Input: 12345678
-Expected: WEAK
-Reason: Length and numbers only.
+Requirements met: 4 / 5
 
------------------------------------------
-Test 8
-Input: Empty password
-Expected: Error message
-Reason: Password cannot be empty.
-
------------------------------------------
-Test 9
-Input: Invalid menu selection
-Expected: Invalid choice message.
-
------------------------------------------
-Test 10
-Input: Menu option 3
-Expected: Application closes.
-
------------------------------------------
-Test 11
-Input: --help
-Expected: Help information displayed.
-
------------------------------------------
-Test 12
-Input: --version
-Expected: Version information displayed.
+Result: PASS
