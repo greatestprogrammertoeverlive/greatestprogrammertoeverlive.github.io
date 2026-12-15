@@ -1,0 +1,71 @@
+
+CPAN 133 - Password Strength Checker
+TEST CASES
+
+-----------------------------------------
+Test 1
+Input: hello
+Expected: WEAK
+Reason: Only lowercase letters are present.
+
+-----------------------------------------
+Test 2
+Input: hello123
+Expected: MEDIUM
+Reason: Length, lowercase letters and numbers.
+
+-----------------------------------------
+Test 3
+Input: Hello123
+Expected: MEDIUM
+Reason: Length, uppercase, lowercase and numbers.
+
+-----------------------------------------
+Test 4
+Input: Hello123!
+Expected: STRONG
+Reason: All five requirements are met.
+
+-----------------------------------------
+Test 5
+Input: ABCDEFGH1!
+Expected: MEDIUM
+Reason: Length, uppercase, number and special character.
+
+-----------------------------------------
+Test 6
+Input: abcdefgh
+Expected: WEAK
+Reason: Length and lowercase letters only.
+
+-----------------------------------------
+Test 7
+Input: 12345678
+Expected: WEAK
+Reason: Length and numbers only.
+
+-----------------------------------------
+Test 8
+Input: Empty password
+Expected: Error message
+Reason: Password cannot be empty.
+
+-----------------------------------------
+Test 9
+Input: Invalid menu selection
+Expected: Invalid choice message.
+
+-----------------------------------------
+Test 10
+Input: Menu option 3
+Expected: Application closes.
+
+-----------------------------------------
+Test 11
+Input: --help
+Expected: Help information displayed.
+
+-----------------------------------------
+Test 12
+Input: --version
+Expected: Version information displayed.
